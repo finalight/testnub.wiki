@@ -1,5 +1,3 @@
-Here’s your content cleanly formatted in **Markdown**, ready to drop into a README or assignment doc 👌
-
 ---
 
 # Match-3 Take-Home Assignment (v3)
